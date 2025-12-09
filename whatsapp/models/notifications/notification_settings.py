@@ -14,3 +14,5 @@ class NotificationSettings:
         self.muted_till: Optional[datetime] = None
 
 
+
+

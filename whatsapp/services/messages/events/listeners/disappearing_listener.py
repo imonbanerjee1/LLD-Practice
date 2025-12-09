@@ -7,3 +7,5 @@ class DisappearingListener(EventListener):
         disappearing_service.apply_disappearing_rules(event.message, event.chat)
 
 
+
+
