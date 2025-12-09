@@ -4,6 +4,7 @@ from models.users.user_settings import UserSettings
 from models.users.user_privacy import UserPrivacy
 from models.users.user_presence import UserPresence
 from models.contacts.contact import Contact
+from models.users.inbox import Inbox
 
 class User:
     def __init__(self):
@@ -14,5 +15,5 @@ class User:
         self.user_privacy: Optional[UserPrivacy] = None
         self.user_presence: Optional[UserPresence] = None
         self.contacts: List[Contact] = []
-        self.chats: List[int] = []
+        self.inbox: Optional[Inbox] = None
 

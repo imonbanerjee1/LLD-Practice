@@ -8,3 +8,5 @@ class Contact:
         self.is_blocked = False
 
 
+
+
